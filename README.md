@@ -212,3 +212,7 @@ link there would be a button that silently does nothing.
   License, self-hosted from `app/fonts/`
 
 Raw inputs are cached in `sources/` so the build does not need the network.
+
+## Licence
+
+The code is released under the [MIT License](LICENSE), copyright Robert Walter-Joseph. Third-party data, artwork, fonts and libraries listed above keep their own licences.
