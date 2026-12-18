@@ -1,7 +1,7 @@
 # Halyard
 
 Rapid-fire flag recognition, with progress that carries over between sessions.
-Personal project — not GPA.
+Created by Robert Walter-Joseph ([@RobertWalterJ](https://github.com/RobertWalterJ)).
 
 Double-click **`Launch Halyard.bat`** (or the Desktop shortcut). It starts a
 local server and opens <http://localhost:8790>.
